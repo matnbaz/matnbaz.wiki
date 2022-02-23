@@ -11,6 +11,7 @@
 1. Clone the repository
 2. Copy `.env.example`, rename it to `.env` and fill it with your Postgres credentials
 3. run `yarn` to install the packages
+    - Check this [page](https://stackoverflow.com/questions/62111860/npm-i-puppeteer-has-failed-to-set-up-chromium-r756035) if you run into any issue downloading puppeteer. (Either use a VPN‌ or skip puppeteer)
 4. OPTIONAL: run `yarn prisma db seed` for some dummy data
 
 ## With Docker
